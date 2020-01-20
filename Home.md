@@ -15,7 +15,7 @@
 
 ## リンク集
 
-- [参考にした記事、文献集](https://github.com/tonouchi510/JeeekFront/wiki/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE%E3%80%81%E5%8F%82%E8%80%83%E8%A8%98%E4%BA%8B%E3%81%AA%E3%81%A9)
+- [参考にした記事、文献集](https://github.com/Kazu1247/JeeekFront/wiki/%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
   - 開発において参考になった記事などを以下のカテゴリに分けてストックしてある
     - JS / TS,  React / Redux / Redux-Saga,  HTML / CSS,  Firestore,  開発エコシステム,  その他
 
