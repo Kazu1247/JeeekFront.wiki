@@ -9,5 +9,4 @@
 
 
 ## その他
-- [環境構築いろいろ](https://github.com/tonouchi510/Jeeek/wiki/環境構築いろいろ)
 - [参考文献](https://github.com/tonouchi510/Jeeek/wiki/References)
