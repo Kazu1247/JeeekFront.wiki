@@ -20,8 +20,6 @@
 
 ## 技術スタック
 
-## アーカイブ的なSomething
 
-- [開発記録](https://github.com/tonouchi510/JeeekFront/wiki/%E9%96%8B%E7%99%BA%E8%A8%98%E9%8C%B2)
 
 
