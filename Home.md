@@ -20,6 +20,7 @@
 
 ## 技術スタック
 
+- フロントエンド+バックエンド
 ![image](https://user-images.githubusercontent.com/19544971/68830267-844f6400-06ee-11ea-83fe-6fa9a91b9ea1.png)
 
 
