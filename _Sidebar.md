@@ -1,5 +1,5 @@
 ## Home
-- [ホーム]()
+- [ホーム](https://github.com/Kazu1247/JeeekFront/wiki/Home/_edit)
 - [開発の進め方]()
 
 ## 開発関連
