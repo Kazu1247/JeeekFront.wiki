@@ -9,4 +9,4 @@
 
 
 ## その他
-- [参考文献](https://github.com/tonouchi510/Jeeek/wiki/References)
+- [リファレンス](https://github.com/Kazu1247/JeeekFront/wiki/%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
